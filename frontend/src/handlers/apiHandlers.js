@@ -1,7 +1,7 @@
 import axios from "axios";
 
-const API_BASE_URL = "https://quizapp-backend-gold.vercel.app/api";
-const API_BASE_URL_LOCAL = "https://quizapp-backend-gold.vercel.app/api";
+const API_BASE_URL = "https://quiz-app-one-rouge.vercel.app/api";
+const API_BASE_URL_LOCAL = "https://quiz-app-one-rouge.vercel.app/api";
 
 export const fetchAllQuestions = async () => {
     try {
